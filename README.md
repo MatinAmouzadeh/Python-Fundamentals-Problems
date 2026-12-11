@@ -1,5 +1,9 @@
 # Python Fundamentals Problems
 
+**[فارسی](#فارسی) · [English](#english)**
+
+**مسیر تمرین‌ها / Browse exercises:** [دورهٔ جادی / Jadi course](./jadi-python-course-exercises/) · [Python Crash Course](./python-crash-course-book/) · [مجموعهٔ مسئله‌ها / Problem set](./python-problem-set/)
+
 ## فارسی
 
 ### معرفی
